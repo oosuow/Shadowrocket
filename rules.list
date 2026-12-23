@@ -48,3 +48,11 @@ DOMAIN-SUFFIX,cohere.com
 
 # Manus
 DOMAIN-SUFFIX,manus.im
+
+# Meta Muse / Meta AI
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN,agent.meta.ai
+
+# Keenable
+DOMAIN-SUFFIX,keenable.ai
