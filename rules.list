@@ -5,7 +5,6 @@ DOMAIN,chat.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,livekit.cloud
-DOMAIN-SUFFIX,sora.com
 
 # Google Gemini
 DOMAIN,gemini.google.com
@@ -76,11 +75,6 @@ DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,elevenlabs.io
 
-# DeepSeek / Moonshot Kimi / Qwen
-DOMAIN-SUFFIX,deepseek.com
-DOMAIN-SUFFIX,moonshot.cn
-DOMAIN-SUFFIX,kimi.com
-DOMAIN-SUFFIX,qwen.ai
 
 # Groq / Together / Fireworks
 DOMAIN-SUFFIX,groq.com
